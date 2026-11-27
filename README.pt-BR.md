@@ -26,7 +26,7 @@ Os componentes de que o Windows realmente precisa já ficam ocultos na lista, en
 
 - **Tudo em uma lista** — Veja em um só lugar os itens de inicialização automática espalhados por pastas de inicialização, registro, Agendador de Tarefas e serviços.
 - **Desativar em vez de apagar** — Desligue com **Disable** e traga de volta quando quiser com **Enable**.
-- **Itens essenciais do Windows ocultos** — Componentes do Windows que não devem ser desativados não aparecem na lista. Com conexão à internet, ele baixa a lista mais recente de itens a ocultar.
+- **Itens essenciais do Windows ocultos** — Componentes do Windows que não devem ser desativados não aparecem na lista.
 - **Nomes fáceis de reconhecer** — Mostra o nome do produto e o ícone de cada programa em vez do nome do arquivo.
 - **Excluir de vez** — Entradas deixadas por programas que você não usa mais podem ser desativadas e depois removidas da lista por completo.
 - **Pesquisar** — Dê um clique duplo em um item que você não conhece para pesquisá-lo na web.
@@ -137,7 +137,6 @@ Não há nada a configurar. O StartCleaner segue sozinho o seguinte:
 - Windows 10 · Windows 11 (64 bits)
 - Permissões de administrador — necessárias para alterar itens de inicialização automática. Uma janela de confirmação aparece ao executá-lo.
 - Nenhum outro componente precisa ser instalado.
-- A conexão à internet é usada apenas para avisos de novas versões e para baixar a lista de itens essenciais do Windows a ocultar. Sem conexão, ele funciona normalmente com a lista embutida.
 
 ## Atualizações
 

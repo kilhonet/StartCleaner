@@ -24,7 +24,7 @@ Los componentes que Windows realmente necesita están ocultos de antemano en la 
 
 - **Todo en una lista** — Vea en un solo lugar los elementos de inicio automático repartidos entre las carpetas de inicio, el registro, el Programador de tareas y los servicios.
 - **Desactivar en lugar de borrar** — Apáguelos con **Desactivar** y recupérelos cuando quiera con **Habilitar**.
-- **Elementos básicos de Windows ocultos** — Los componentes de Windows que no deben desactivarse no aparecen en la lista. Con conexión a internet, descarga la lista más reciente de elementos que ocultar.
+- **Elementos básicos de Windows ocultos** — Los componentes de Windows que no deben desactivarse no aparecen en la lista.
 - **Nombres fáciles de reconocer** — Muestra el nombre del producto y el icono de cada programa en lugar del nombre de archivo.
 - **Eliminar del todo** — Las entradas que dejan programas que ya no usa se pueden desactivar y luego eliminar por completo de la lista.
 - **Buscar información** — Haga doble clic en un elemento que no reconozca para buscarlo en la web.
@@ -135,7 +135,6 @@ No hay nada que configurar. StartCleaner sigue por sí mismo lo siguiente:
 - Windows 10 · Windows 11 (64 bits)
 - Permisos de administrador — necesarios para cambiar los elementos de inicio automático. Al ejecutarlo aparece una ventana de confirmación.
 - No hace falta instalar otros componentes.
-- La conexión a internet solo se usa para los avisos de nuevas versiones y para descargar la lista de elementos básicos de Windows que ocultar. Sin conexión, funciona igual con su lista integrada.
 
 ## Actualizaciones
 

@@ -24,7 +24,7 @@ Windows components that the system really needs are hidden from the list in adva
 
 - **One list for everything** — See autorun items scattered across startup folders, the registry, Task Scheduler and services in one place.
 - **Turn off instead of delete** — Switch items off with **Disable** and bring them back any time with **Enable**.
-- **Windows essentials hidden** — Windows components that must not be turned off don't appear in the list. When you're online, it fetches the latest list of items to hide.
+- **Windows essentials hidden** — Windows components that must not be turned off don't appear in the list.
 - **Easy-to-recognize names** — Shows each program's product name and icon instead of a file name.
 - **Delete for good** — Leftover entries from programs you no longer use can be turned off and then removed from the list entirely.
 - **Look it up** — Double-click an item you don't recognize to look it up on the web.
@@ -135,7 +135,6 @@ There's nothing to set. StartCleaner follows these on its own:
 - Windows 10 · Windows 11 (64-bit)
 - Administrator rights — needed to change autorun items. A permission prompt appears when you run it.
 - No other components to install.
-- The internet connection is used only for new-version notices and for fetching the list of Windows essentials to hide. Without a connection, it works as usual with its built-in list.
 
 ## Updates
 

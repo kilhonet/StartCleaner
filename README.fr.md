@@ -24,7 +24,7 @@ Les éléments de base dont Windows a vraiment besoin sont masqués d'avance dan
 
 - **Une seule liste pour tout** — Voyez au même endroit les éléments de lancement automatique répartis entre dossiers de démarrage, registre, Planificateur de tâches et services.
 - **Désactiver plutôt que supprimer** — Éteignez-les avec **Désactiver** et récupérez-les à tout moment avec **Activer**.
-- **Éléments de base de Windows masqués** — Les composants de Windows qu'il ne faut pas désactiver n'apparaissent pas dans la liste. Avec une connexion Internet, il récupère la liste la plus récente des éléments à masquer.
+- **Éléments de base de Windows masqués** — Les composants de Windows qu'il ne faut pas désactiver n'apparaissent pas dans la liste.
 - **Des noms faciles à reconnaître** — Affiche le nom du produit et l'icône de chaque programme plutôt que le nom du fichier.
 - **Suppression définitive** — Les entrées laissées par des programmes que vous n'utilisez plus peuvent être désactivées puis retirées complètement de la liste.
 - **Se renseigner** — Double-cliquez sur un élément inconnu pour le rechercher sur le Web.
@@ -135,7 +135,6 @@ Il n'y a rien à régler. StartCleaner suit de lui-même ce qui suit :
 - Windows 10 · Windows 11 (64 bits)
 - Droits d'administrateur — nécessaires pour modifier les éléments de lancement automatique. Une demande de confirmation s'affiche au lancement.
 - Aucun autre composant à installer.
-- La connexion Internet ne sert qu'aux annonces de nouvelles versions et à la récupération de la liste des éléments de base de Windows à masquer. Sans connexion, il fonctionne normalement avec sa liste intégrée.
 
 ## Mises à jour
 
